@@ -27676,11 +27676,11 @@
     "source_url": "https://jobs.ashbyhq.com/openai/51977acc-b1f8-48af-bde6-95ddba936d65",
     "first_seen_at": "2026-08-26T19:38:50.323Z",
     "posted_at": "2026-08-26T17:58:25.333+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-04T01:33:36.400Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

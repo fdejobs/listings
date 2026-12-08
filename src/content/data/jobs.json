@@ -3075,8 +3075,8 @@
     ],
     "travel_pct_band": "low_0_25",
     "customer_facing_pct_band": "high_50_plus",
-    "comp_base_min": 265000,
-    "comp_base_max": 325000,
+    "comp_base_min": 155000,
+    "comp_base_max": 240000,
     "comp_currency": "USD",
     "equity_offered": false,
     "equity_note": null,
@@ -16797,11 +16797,11 @@
     "source_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8820652002",
     "first_seen_at": "2026-10-12T14:00:25.302Z",
     "posted_at": "2026-11-19T16:47:39-05:00",
-    "expires_at": null,
+    "expires_at": "2026-12-08T17:53:15.602Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -33012,11 +33012,11 @@
     "source_url": "https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34",
     "first_seen_at": "2026-09-03T10:27:18.164Z",
     "posted_at": "2021-02-12T23:39:20.732Z",
-    "expires_at": "2026-11-12T14:21:23.516Z",
+    "expires_at": null,
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "expired",
+    "status": "live",
     "is_featured": false
   },
   {

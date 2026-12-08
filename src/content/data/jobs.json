@@ -4689,11 +4689,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/f7ec7811-a573-42fa-8ade-01e2d07681ef",
     "first_seen_at": "2026-06-22T23:05:51.848Z",
     "posted_at": "2026-06-22T21:43:35.904+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-08T11:25:45.667Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

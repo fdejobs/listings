@@ -31839,11 +31839,11 @@
     "source_url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
     "first_seen_at": "2026-08-31T22:13:33.884Z",
     "posted_at": "2026-08-31T16:27:36.814Z",
-    "expires_at": null,
+    "expires_at": "2026-12-14T02:59:28.835Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -31870,11 +31870,11 @@
     "source_url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
     "first_seen_at": "2026-07-25T01:55:37.381Z",
     "posted_at": "2025-10-29T18:27:22.352Z",
-    "expires_at": null,
+    "expires_at": "2026-12-14T02:59:28.835Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -31901,11 +31901,11 @@
     "source_url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
     "first_seen_at": "2026-07-25T01:55:37.381Z",
     "posted_at": "2025-10-29T20:26:17.197Z",
-    "expires_at": null,
+    "expires_at": "2026-12-14T02:59:28.835Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -31932,11 +31932,11 @@
     "source_url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
     "first_seen_at": "2026-07-25T01:55:37.381Z",
     "posted_at": "2025-10-29T20:27:12.326Z",
-    "expires_at": null,
+    "expires_at": "2026-12-14T02:59:28.835Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

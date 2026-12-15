@@ -4178,11 +4178,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/44264403-5674-40b7-8b8d-e60b0a86e9ec",
     "first_seen_at": "2026-07-19T01:54:45.996Z",
     "posted_at": "2026-10-14T02:56:58.130+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4268,11 +4268,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
     "first_seen_at": "2026-11-10T01:00:06.789Z",
     "posted_at": "2026-11-09T20:01:11.235+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4328,11 +4328,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/7678325b-cd6c-4cf6-97af-26ba37e615ab",
     "first_seen_at": "2026-11-10T01:00:06.788Z",
     "posted_at": "2026-11-09T19:54:56.973+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4392,11 +4392,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/34cecd0c-c392-4454-8ef5-261310541011",
     "first_seen_at": "2026-06-03T20:00:13.467Z",
     "posted_at": "2026-10-06T20:10:13.873+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4422,11 +4422,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/c4afc6fd-b8c8-413f-9010-0000323304aa",
     "first_seen_at": "2026-11-10T01:00:06.787Z",
     "posted_at": "2026-11-09T21:10:30.362+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4453,11 +4453,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/62dbe8b8-74d9-464e-b6f0-5370d79332bd",
     "first_seen_at": "2026-11-18T14:52:16.144Z",
     "posted_at": "2026-11-18T00:20:46.940+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4483,11 +4483,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
     "first_seen_at": "2026-09-23T15:50:45.623Z",
     "posted_at": "2026-09-23T15:41:05.246+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4513,11 +4513,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/6960dfef-6dc1-4dbb-887b-0fc9e6e4292e",
     "first_seen_at": "2026-07-23T19:02:02.539Z",
     "posted_at": "2026-07-23T18:55:03.369+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4664,11 +4664,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/9f5d7596-501a-4934-9a25-daba53412e95",
     "first_seen_at": "2026-11-18T23:44:03.755Z",
     "posted_at": "2026-11-18T17:29:42.285+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4694,11 +4694,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/c30b1b69-518a-4fdd-a316-667380bcd608",
     "first_seen_at": "2026-09-28T12:28:57.423Z",
     "posted_at": "2026-09-28T03:29:07.519+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
@@ -4786,11 +4786,11 @@
     "source_url": "https://jobs.ashbyhq.com/cursor/0473120a-7dd7-4604-b5f6-0b834cc6e782",
     "first_seen_at": "2026-11-10T01:00:06.787Z",
     "posted_at": "2026-11-09T21:17:17.526+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-15T19:53:51.887Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

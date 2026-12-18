@@ -3153,11 +3153,11 @@
     "source_url": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
     "first_seen_at": "2026-06-03T20:00:13.420Z",
     "posted_at": "2026-09-01T23:06:28.297+00:00",
-    "expires_at": null,
+    "expires_at": "2026-12-18T21:27:38.359Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

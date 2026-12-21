@@ -6474,11 +6474,11 @@
     "source_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907988002",
     "first_seen_at": "2026-10-22T16:22:03.317Z",
     "posted_at": "2026-12-04T04:21:30-05:00",
-    "expires_at": null,
+    "expires_at": "2026-12-21T06:34:56.486Z",
     "classifier_confidence": 0.86,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {

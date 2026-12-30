@@ -32940,11 +32940,11 @@
     "source_url": "https://jobs.lever.co/palantir/5a99fe16-1bda-4313-ace2-a11ea6e58f0c",
     "first_seen_at": "2026-05-29T21:45:00.000Z",
     "posted_at": "2026-04-22T19:15:03.941Z",
-    "expires_at": null,
+    "expires_at": "2026-12-30T13:27:55.947Z",
     "classifier_confidence": 0.8,
     "classifier_reasoning": "Heuristic fallback used because OPENAI_API_KEY was not configured.",
     "classifier_version": "fde-classifier-v4",
-    "status": "live",
+    "status": "expired",
     "is_featured": false
   },
   {
